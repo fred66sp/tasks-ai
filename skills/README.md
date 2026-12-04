@@ -33,8 +33,9 @@ de samber ha seguido avanzando desde entonces. Las cuatro de `SKILLS-AGP` salen 
 `src/<skill>/` —en `.skills/` solo hay enrutadores de un solo fichero— y su única
 divergencia respecto a esa revisión es la línea `license:` de su frontmatter, que la
 declaración MIT de este proyecto añade. El texto completo de las dos licencias MIT, con su
-línea de copyright, vive en `skills/LICENSES/`; el repositorio no lleva `LICENSE` propio y
-licenciar el producto queda como decisión aparte del PO.
+línea de copyright, vive en `skills/LICENSES/`; el producto se distribuye bajo MIT —
+[README.md](../README.md) y el [LICENSE](../LICENSE) del repositorio—, y la copia MIT de
+las skills de `SKILLS-AGP` entra en ese estado sin añadir texto al suyo.
 
 Las trece declaran su licencia en el frontmatter: las de terceros conservan además el autor
 y la página de metadatos con los que vinieron, y las de desarrollo propio declaran su

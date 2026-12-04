@@ -473,8 +473,8 @@ tablero para que el agente decida, no para que lo lea entero.
 - El árbol del tablero se recorta a 40 tareas y lo que queda fuera se cuenta en una
   línea, para que el agente sepa que hay más y lo pida.
 - Las listas de en curso y de lo que se puede empezar se recortan a 8, con su recuento.
-- El detalle de una tarea trae su descripción entera y los 10 comentarios más recientes,
-  con el total a la vista.
+- El detalle de una tarea trae su descripción y todos sus comentarios, tal como los
+  guarda el producto: sin recorte ni total, porque no hay nada que contar fuera.
 - Los comentarios que salen —en `tasks_comment_list` y en el detalle— llevan su cuerpo
   entero, con sus líneas: lo que se lee se puede volver a escribir en
   `tasks_comment_edit` sin perder nada.
@@ -488,6 +488,12 @@ la decisión o el bloqueo se comentan cuando surgen; cerrar con `done` es lo úl
 espera la revisión o el pedido expreso de la persona.
 
 ### Errores
+
+ Estas dos clasificaciones corresponden a superficies distintas y no se mezclan: la
+ siguiente es la del CLI convencional y la API HTTP (`ErrInvalid`/`ErrNotFound`,
+ `ErrConflict` y los fallos de la maquinaria), y la clasificación de `aif` —`invalid`
+ para la referencia y el valor que el consumidor repara, `denied` para `ErrConflict` y
+ `failed` para el resto— está descrita en «El subcomando aif», más abajo.
 
 - La salida `2` es el mal uso. Una bandera que no encaja o una entrada que el núcleo
   rechaza como inválida. La salida `1` es el fallo: el proyecto no está instalado, la
